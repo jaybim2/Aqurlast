@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             KelasSeeder::class,
             AdminSeeder::class,
             SiswaDummySeeder::class,
+            MomentsDummySeeder::class,
         ]);
     }
 }

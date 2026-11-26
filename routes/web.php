@@ -1,18 +1,19 @@
 <?php
 
 use App\Http\Controllers\BerandaController;
+use App\Http\Controllers\SejarahController;
 use App\Http\Controllers\SiswaController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [BerandaController::class, 'index']);
 
+Route::get('/sejarah', [SejarahController::class, 'index']);
 Route::get('/angkatan', [SiswaController::class, 'angkatan']);
 Route::get('/angkatan/{slug}', [SiswaController::class, 'showKelas']);
 Route::get('/siswa', [SiswaController::class, 'index']);
 Route::get('/siswa/{slug}', [SiswaController::class, 'show']);
 
-// Route publik sementara sebelum halaman T08-T12 dibuat
-Route::get('/sejarah', fn () => view('coming-soon', ['title' => 'Sejarah Angkatan']));
+// Route publik sementara sebelum halaman T09-T12 dibuat
 Route::get('/galeri', fn () => view('coming-soon', ['title' => 'Galeri']));
 Route::get('/guru', fn () => view('coming-soon', ['title' => 'Guru & TU']));
 Route::get('/memorial', fn () => view('coming-soon', ['title' => 'Memorial']));
