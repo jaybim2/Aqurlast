@@ -20,3 +20,4 @@ class EkskulController extends Controller
         ]);
     }
 }
+
