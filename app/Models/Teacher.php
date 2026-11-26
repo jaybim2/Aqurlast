@@ -51,3 +51,4 @@ class Teacher extends Model
         return implode('', $letters) ?: 'GT';
     }
 }
+

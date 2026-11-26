@@ -20,6 +20,7 @@ class DatabaseSeeder extends Seeder
             SiswaDummySeeder::class,
             MomentsDummySeeder::class,
             GuruDummySeeder::class,
+            GaleriDummySeeder::class,
         ]);
     }
 }

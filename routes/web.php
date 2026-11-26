@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\BerandaController;
+use App\Http\Controllers\GaleriController;
 use App\Http\Controllers\GuruController;
 use App\Http\Controllers\SejarahController;
 use App\Http\Controllers\SiswaController;
@@ -13,11 +14,12 @@ Route::get('/angkatan', [SiswaController::class, 'angkatan']);
 Route::get('/angkatan/{slug}', [SiswaController::class, 'showKelas']);
 Route::get('/siswa', [SiswaController::class, 'index']);
 Route::get('/siswa/{slug}', [SiswaController::class, 'show']);
+Route::get('/galeri', [GaleriController::class, 'index']);
+Route::get('/galeri/{slug}', [GaleriController::class, 'show']);
 Route::get('/guru', [GuruController::class, 'index']);
 Route::get('/tentang', [BerandaController::class, 'tentang']);
 
-// Route publik sementara sebelum halaman T10-T12 dibuat
-Route::get('/galeri', fn () => view('coming-soon', ['title' => 'Galeri']));
+// Route publik sementara sebelum halaman T11-T12 dibuat
 Route::get('/memorial', fn () => view('coming-soon', ['title' => 'Memorial']));
 
 Route::prefix('admin')->group(function () {
