@@ -60,3 +60,4 @@ class Student extends Model
         return implode('', $letters) ?: 'AQ';
     }
 }
+

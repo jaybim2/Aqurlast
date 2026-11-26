@@ -50,3 +50,4 @@ class BerandaController extends Controller
         ]);
     }
 }
+

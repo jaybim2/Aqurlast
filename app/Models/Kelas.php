@@ -63,3 +63,4 @@ class Kelas extends Model
         return $this->hasMany(Student::class, 'kelas_id')->orderBy('sort_order');
     }
 }
+
