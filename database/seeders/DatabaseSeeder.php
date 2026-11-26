@@ -21,6 +21,7 @@ class DatabaseSeeder extends Seeder
             MomentsDummySeeder::class,
             GuruDummySeeder::class,
             GaleriDummySeeder::class,
+            VideoSeeder::class,
         ]);
     }
 }
