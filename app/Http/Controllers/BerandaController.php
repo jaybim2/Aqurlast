@@ -49,5 +49,13 @@ class BerandaController extends Controller
             'previewFoto' => $previewFoto,
         ]);
     }
+
+    /**
+     * Display the About page with school info, credits, and archive link.
+     */
+    public function tentang(): View
+    {
+        return view('tentang');
+    }
 }
 

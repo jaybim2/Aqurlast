@@ -21,3 +21,4 @@ class SejarahController extends Controller
         ]);
     }
 }
+

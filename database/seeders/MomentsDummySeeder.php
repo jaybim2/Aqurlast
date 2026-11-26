@@ -52,3 +52,4 @@ class MomentsDummySeeder extends Seeder
         }
     }
 }
+

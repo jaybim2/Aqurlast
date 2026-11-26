@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\BerandaController;
+use App\Http\Controllers\GuruController;
 use App\Http\Controllers\SejarahController;
 use App\Http\Controllers\SiswaController;
 use Illuminate\Support\Facades\Route;
@@ -12,12 +13,12 @@ Route::get('/angkatan', [SiswaController::class, 'angkatan']);
 Route::get('/angkatan/{slug}', [SiswaController::class, 'showKelas']);
 Route::get('/siswa', [SiswaController::class, 'index']);
 Route::get('/siswa/{slug}', [SiswaController::class, 'show']);
+Route::get('/guru', [GuruController::class, 'index']);
+Route::get('/tentang', [BerandaController::class, 'tentang']);
 
-// Route publik sementara sebelum halaman T09-T12 dibuat
+// Route publik sementara sebelum halaman T10-T12 dibuat
 Route::get('/galeri', fn () => view('coming-soon', ['title' => 'Galeri']));
-Route::get('/guru', fn () => view('coming-soon', ['title' => 'Guru & TU']));
 Route::get('/memorial', fn () => view('coming-soon', ['title' => 'Memorial']));
-Route::get('/tentang', fn () => view('coming-soon', ['title' => 'Tentang']));
 
 Route::prefix('admin')->group(function () {
     Route::get('/', fn () => view('admin.dashboard'));
