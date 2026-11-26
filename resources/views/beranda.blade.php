@@ -51,6 +51,14 @@
                     <p class="mt-1 text-xs sm:text-sm font-medium text-stone-600">Ekskul</p>
                 </div>
             </div>
+            <div class="mt-5 text-center">
+                <a
+                    href="{{ url('/ekskul') }}"
+                    class="inline-flex items-center justify-center px-4 py-2 rounded-lg border border-stone-300 hover:border-stone-500 text-stone-800 hover:bg-stone-100 text-xs sm:text-sm font-semibold transition-colors"
+                >
+                    Lihat 24 Ekskul
+                </a>
+            </div>
         </div>
     </section>
 

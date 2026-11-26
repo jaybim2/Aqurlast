@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\BerandaController;
+use App\Http\Controllers\EkskulController;
 use App\Http\Controllers\GaleriController;
 use App\Http\Controllers\GuruController;
 use App\Http\Controllers\MemorialController;
@@ -20,6 +21,7 @@ Route::get('/galeri/{slug}', [GaleriController::class, 'show']);
 Route::get('/guru', [GuruController::class, 'index']);
 Route::get('/memorial', [MemorialController::class, 'index']);
 Route::get('/tentang', [BerandaController::class, 'tentang']);
+Route::get('/ekskul', [EkskulController::class, 'index']);
 
 Route::prefix('admin')->group(function () {
     Route::get('/', fn () => view('admin.dashboard'));
