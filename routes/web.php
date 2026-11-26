@@ -9,9 +9,9 @@ Route::get('/', [BerandaController::class, 'index']);
 Route::get('/angkatan', [SiswaController::class, 'angkatan']);
 Route::get('/angkatan/{slug}', [SiswaController::class, 'showKelas']);
 Route::get('/siswa', [SiswaController::class, 'index']);
+Route::get('/siswa/{slug}', [SiswaController::class, 'show']);
 
-// Route publik sementara sebelum halaman T07-T12 dibuat
-Route::get('/siswa/{slug}', fn (string $slug) => view('coming-soon', ['title' => 'Detail Siswa']));
+// Route publik sementara sebelum halaman T08-T12 dibuat
 Route::get('/sejarah', fn () => view('coming-soon', ['title' => 'Sejarah Angkatan']));
 Route::get('/galeri', fn () => view('coming-soon', ['title' => 'Galeri']));
 Route::get('/guru', fn () => view('coming-soon', ['title' => 'Guru & TU']));

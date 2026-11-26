@@ -83,4 +83,30 @@ class SiswaController extends Controller
             'students' => $students,
         ]);
     }
+
+    /**
+     * Display a single student's public profile by slug, or 404 if hidden/not found.
+     */
+    public function show(string $slug): View
+    {
+        $siswa = Student::with('kelas')
+            ->where('slug', $slug)
+            ->where('izin_tampil', true)
+            ->whereHas('kelas', fn ($q) => $q->where('is_visible', true))
+            ->firstOrFail();
+
+        $temanSekelas = Student::with('kelas')
+            ->where('kelas_id', $siswa->kelas_id)
+            ->where('id', '!=', $siswa->id)
+            ->where('izin_tampil', true)
+            ->orderBy('sort_order')
+            ->take(4)
+            ->get();
+
+        return view('siswa.show', [
+            'siswa' => $siswa,
+            'temanSekelas' => $temanSekelas,
+        ]);
+    }
 }
+
