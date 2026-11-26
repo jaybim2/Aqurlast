@@ -41,3 +41,4 @@ class SiswaDummySeeder extends Seeder
         }
     }
 }
+
